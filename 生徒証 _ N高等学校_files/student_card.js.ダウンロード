@@ -1,0 +1,153 @@
+$(function() {
+  let runTimes = 0;
+  let tkey = Date.now();
+  let maxTime = tkey + 5 * 60 * 1000;
+  let beforeTime = new Date().getTime();
+
+  $(".js-clock").text(luxon.DateTime.fromMillis(tkey).setZone("Asia/Tokyo").toFormat('yyyy/LL/dd HH:mm:ss'));
+  this._timer = new Worker("/static/js/countDown.js");
+  this._timer.addEventListener('message', (e) => {
+    runTimes = e.data;
+    if (Math.abs(new Date().getTime() - beforeTime) > 3000) {
+      location.reload();
+    } else {
+      beforeTime = new Date().getTime();
+    }
+    $(".js-clock").text(luxon.DateTime.fromMillis(tkey + e.data).setZone("Asia/Tokyo").toFormat('yyyy/LL/dd HH:mm:ss'));
+  }, false);
+  this._timer.postMessage(null);
+
+  $(".move-page-top").remove();
+  $(".sp-fixed-footer").remove();
+  var timer = new Date().getTime() +  5 * 60 * 1000;
+  $(document).on("contextmenu",function(){
+    return false;
+  });
+  $(function(){
+    $('img').attr('onmousedown', 'return false');
+    $('img').attr('onselectstart', 'return false');
+    $('img').attr('oncontextmenu', 'return false');
+  });
+
+  loadImage(".school-logo",26);
+  loadImage(".student-card-title", 25);
+  loadImage(".student-body", undefined);
+  loadFaceImage(".face-image > img");
+
+  function loadImage(selector, size) {
+    $element = $(selector).data("key")
+    const PATH = location.href.replace("/index", "/a");
+    let img = new Image();
+
+    //画像の高さをimg要素のheight属性の値に設定
+    
+  }
+
+  function loadFaceImage(selector) {
+    $element = $(selector).data("key")
+    const PATH = location.href.replace("/index", "/b");
+    getFaceImage(PATH + "?id=" + $element, function(base64Result) {
+      $(selector).attr("src", base64Result);
+    });
+  }
+
+  function getFaceImage(url, callback){
+    return null
+  }
+
+  const logoPartsList = ['.js-logo-parts1', '.js-logo-parts2','.js-logo-parts3','.js-logo-parts4','.js-logo-parts5','.js-logo-parts6','.js-logo-parts7'];
+
+  window.addEventListener('beforeprint', (event) => {
+    $('.js-logo-parts-group').css("display", "none");
+    $('.js-logo-parts0').css("display", "block");
+
+  });
+  window.addEventListener('afterprint', (event) => {
+    $('.js-logo-parts-group').css("display", "block");
+    $('.js-logo-parts0').css("display", "none");
+  });
+
+  function timeout() {
+    // 1000ミリ秒（1秒）毎に更新
+    setTimeout(function() {
+      if (tkey + runTimes >= maxTime) {
+        setTimeout(function () {
+          location.reload();
+        },1000);
+      }
+      timeout();
+    },1000);
+  }
+
+  /**
+   * 学園のロゴを表示する
+   */
+  function logoAnime(index = 0) {
+    const duration = 1400;
+    const delay = 350;
+
+    setTimeout(function () {
+      if (index < logoPartsList.length) {
+        $(logoPartsList[index]).fadeIn(delay);
+        logoAnime(index + 1);
+      } else {
+        logoPartsList.forEach(function (selector) { $(selector).fadeOut(delay * 2); });
+        logoAnime();
+      }
+    }, duration);
+  }
+
+  function resize() {
+    for (
+        let size = 24;
+        $(".js-resize").height() >= 18 * 2 && size >= 18;
+        size -= 1
+    ) {
+      $(".js-resize").css("font-size", size + "px");
+    }
+    for (
+        let size = 20;
+        $(".js-resize-20").height() >= 16 * 2 && size >= 16;
+        size -= 1
+    ) {
+      $(".js-resize-20").css("font-size", size + "px");
+    }
+
+    if ($(".sign-message").height() > 24) {
+      $(".sign-area-outline").css("height", 114);
+    }
+    for (
+        let size = 14;
+        $(".js-resize-14").height() >= 12 * 2 && size >= 12;
+        size -= 1
+    ) {
+      $(".js-resize-14").css("font-size", size + "px");
+    }
+
+    for (
+        let size = 12;
+        $(".js-resize-footer").height() >= 10 * 2 && size >= 10;
+        size -= 1
+    ) {
+      $(".js-resize-12").css("font-size", size + "px");
+    }
+    if ($(".footer").height() > 50) {
+      $(".js-resize-footer").css("width", "100%");
+    }
+
+  }
+  //ブラウザを開いたとき
+  resize();
+  //ウインドウサイズを変えたとき
+  window.addEventListener('resize', () => {
+    resize();
+  });
+
+  // ロゴ画像をアニメーション表示する。
+  logoAnime(0);
+  // 5分間、放置したら２段階認証へ遷移する。
+
+  $('body').on('click', function () {
+    maxTime = tkey + runTimes + 5 * 60 * 1000;
+  });
+});

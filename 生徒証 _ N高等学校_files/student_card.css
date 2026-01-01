@@ -1,0 +1,682 @@
+@media print, screen and (max-width:767.98px) {
+  /* ここにSP向けのCSS指定 */
+  body {
+    -webkit-print-color-adjust: exact;
+  }
+  div.student-card {
+    display: block;
+    width: 100%;
+    min-width: 288px;
+    max-width: 358px;
+    margin: 0 auto;
+    border-radius: 13px;
+    box-shadow: 0px 6px 12px rgba(33, 37, 41, 0.25);
+  }
+
+  .student-card > .header {
+    position:relative;
+    height: 54px;
+
+    display: flex;
+    justify-content:space-between;
+    padding: 16px 20px 12px;
+    gap: 10px;
+
+    align-items: center;
+
+    left: 0%;
+    right: 0%;
+    top: calc(50% - 54px/2 - 263px);
+
+    background: #FFFFFF;
+    box-shadow: 0px 1px 0px #DEE2E6;
+    -webkit-border-radius: 13px 13px 0px 0px;
+    -moz-border-radius: 13px 13px 0px 0px;
+    border-radius: 13px 13px 0px 0px;
+  }
+  .modal-header {
+    padding: 16px 12px;
+    background-color: #f8f9fa;
+    border-color: transparent;
+  }
+  .modal-header .btn-close {
+    margin: -12.5px 0 -12.5px auto;
+    padding: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #fff;
+  }
+  .student-card > .header:after{
+    content:"";
+    clear:both;
+    display:block;
+  }
+  .student-card > .header > div.school-logo {
+    float: left;
+    height: 26px;
+  }
+  .student-card > .header > .student-card-title {
+    float: right;
+    height: 25px;
+    position:absolute;
+    right:0;
+    margin-right: 21px;
+  }
+  .student-card > .body-outline {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  .student-card > .body-outline > .body {
+    position: relative;
+    min-height: 466px;
+    width: 100%;
+    bottom: 0;
+
+
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: cover;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .student-card > .footer {
+    position: relative;
+    min-height: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 20px;
+
+    gap: 10px;
+    color: #FFFFFF;
+
+    align-items: center;
+
+    left: 0%;
+    right: 0%;
+    top: calc(50% - 54px/2 - 263px);
+
+    background: #000066;
+    border-radius: 0px 0px 13px 13px;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .js-clock {
+    font-size: 14px;
+    font-weight: 300;
+  }
+
+  .student-card > .footer > .btn-area {
+    float: right;
+    position: relative;
+    right: 0;
+    text-align: right;
+  }
+
+  .student-card > .footer > .btn-area > .btn {
+    box-sizing: border-box;
+
+    /* Auto layout */
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 4px 8px 3px;
+    text-decoration: none;
+    vertical-align: middle;
+    gap: 4px;
+    background: #FFFFFF;
+
+    border: 1px solid #DEE2E6;
+    border-radius: 4px;
+
+
+    font-weight: bold;
+    font-size: 12px;
+
+    color: #495057;
+  }
+
+  .logo-parts0, .logo-parts1,.logo-parts2,.logo-parts3,.logo-parts4,.logo-parts5,.logo-parts6,.logo-parts7 {
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    margin: 32% 12% 0 18%;
+    z-index: 10;
+    background-repeat: no-repeat;
+    -webkit-print-color-adjust: exact;
+    border: 0;
+    outline: 0;
+    -webkit-appearance: none;
+  }
+
+  .logo-parts0 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M53.2459%20104.639L20.918%20205.472L0%20144.592L53.2459%20104.639Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M66.5576%2095.126L32.3281%20195.959L53.2462%20258.743L66.5576%2095.126Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M74.1637%20119.858L62.7539%20281.572H127.41L74.1637%20119.858Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M74.1638%2089.4185L127.41%20251.132H192.065L74.1638%2089.4185Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M45.6392%2038.0504L163.541%20201.667L98.8851%200L45.6392%2038.0504Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M117.902%2026.6357L182.558%20228.303L171.148%2064.6861L117.902%2026.6357Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3Cpath%20d%3D%22M178.754%2076.1006L192.065%20239.717L232%20114.151L178.754%2076.1006Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts1 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M53.2459%20104.639L20.918%20205.472L0%20144.592L53.2459%20104.639Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts2 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M66.5576%2095.126L32.3281%20195.959L53.2462%20258.743L66.5576%2095.126Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts3 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M74.1637%20119.858L62.7539%20281.572H127.41L74.1637%20119.858Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts4 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M74.1638%2089.4185L127.41%20251.132H192.065L74.1638%2089.4185Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts5 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M45.6392%2038.0504L163.541%20201.667L98.8851%200L45.6392%2038.0504Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts6 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M117.902%2026.6357L182.558%20228.303L171.148%2064.6861L117.902%2026.6357Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+  .logo-parts7 {
+    background: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M178.754%2076.1006L192.065%20239.717L232%20114.151L178.754%2076.1006Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E') no-repeat 0 0 / contain;
+  }
+
+  .logo-parts1::before,.logo-parts2::before,.logo-parts3::before,.logo-parts4::before,.logo-parts5::before,.logo-parts6::before,.logo-parts7::before {
+    background-color: rgba(0, 0, 0, 0.0);
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+  }
+
+  .fadeIn1{
+    animation-name:fadeInAnime;
+    animation-delay: 300ms;
+    animation-duration: 1100ms;
+    animation-fill-mode:forwards;
+    animation-timing-function: ease-in;
+    transition: .8s;
+    opacity:0;
+  }
+  .fadeIn2{
+    animation-name:fadeInAnime;
+    animation-delay: 600ms;
+    animation-duration: 1400ms;
+    animation-fill-mode:forwards;
+    animation-timing-function: ease-in;
+    transition: .8s;
+    opacity:0;
+  }
+  @keyframes fadeInAnime{
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .student-card > .body-outline > .body > .detail {
+    padding: 20px 0 20px 20px;
+    position: relative;
+    min-height: 352px;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area {
+    display: -webkit-flex;
+    display: flex;
+    width: 100%;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area > .face-image {
+    display: inline-block;
+    width: 50%;
+    min-width: 147px;
+    padding-right: 12px;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area > .face-image > img {
+    z-index: 5;
+    width: 100%;
+    border-radius: 13px;
+  }
+  .student-card > .body-outline > .body > .detail > .top-area > .right-area {
+    display: inline-block;
+    position: relative;
+    margin: auto 0;
+    width: 50%;
+  }
+
+  .student-card > .body-outline > .body > .detail > .bottom-area {
+    display: block;
+    padding-right: 20px;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline {
+    position: relative;
+    bottom:0px;
+    right:0px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    height: 98px;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline > .sign-message {
+    float: right;
+    font-size: 14px;
+    padding-left: 20px;
+    font-weight: 500;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline > .sign-name {
+    float: right;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    padding-right: 24px;
+  }
+
+  .title {
+    padding-right: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+
+    letter-spacing: 0.05em;
+
+    color: #45429D;
+    background-color: unset;
+    vertical-align: baseline;
+
+  }
+
+  .view-per-title {
+    width: 5.7rem;
+    vertical-align: top;
+  }
+  .view-per-value {
+    font-size: 14px;
+  }
+
+
+}
+@media screen and (min-width:768px) {
+  #main {
+    margin-top: 16px!important;
+  }
+  /* ここにPC向けのCSS指定 */
+  div.student-card {
+    display: block;
+    width: 100%;
+    min-width: 288px;
+    max-width: 358px;
+    margin: 0 auto;
+    border-radius: 13px;
+    box-shadow: 0px 6px 12px rgba(33, 37, 41, 0.25);
+  }
+
+  .student-card > .header {
+    position:relative;
+    height: 54px;
+
+    display: flex;
+    justify-content:space-between;
+    padding: 16px 20px 12px;
+    gap: 10px;
+
+    align-items: center;
+
+    left: 0%;
+    right: 0%;
+    top: calc(50% - 54px/2 - 263px);
+
+    background: #FFFFFF;
+    box-shadow: 0px 1px 0px #DEE2E6;
+    -webkit-border-radius: 13px 13px 0px 0px;
+    -moz-border-radius: 13px 13px 0px 0px;
+    border-radius: 13px 13px 0px 0px;
+  }
+  .modal-header {
+    padding: 16px 12px;
+    background-color: #f8f9fa;
+    border-color: transparent;
+  }
+  .modal-header .btn-close {
+    margin: -12.5px 0 -12.5px auto;
+    padding: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    background-color: #fff;
+  }
+  .student-card > .header:after{
+    content:"";
+    clear:both;
+    display:block;
+  }
+  .student-card > .header > div.school-logo {
+    float: left;
+    height: 26px;
+  }
+  .student-card > .header > .student-card-title {
+    float: right;
+    height: 25px;
+    position:absolute;
+    right:0;
+    margin-right: 21px;
+  }
+  .student-card > .body-outline {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  .student-card > .body-outline > .body {
+    position: relative;
+    min-height: 466px;
+    width: 100%;
+    bottom: 0;
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: cover;
+  }
+
+  .student-card > .footer {
+    position: relative;
+    height: 44px;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 20px;
+
+    gap: 10px;
+    color: #FFFFFF;
+
+    align-items: center;
+
+    left: 0%;
+    right: 0%;
+    top: calc(50% - 54px/2 - 263px);
+
+    background: #000066;
+    border-radius: 0px 0px 13px 13px;
+  }
+
+  .js-clock {
+    font-size: 14px;
+    font-weight: 300;
+  }
+
+  .student-card > .footer > .btn-area {
+    float: right;
+    position: relative;
+    right: 0;
+    text-align: right;
+  }
+
+  .student-card > .footer > .btn-area > .btn {
+    box-sizing: border-box;
+
+    /* Auto layout */
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 13px;
+    margin-bottom: 12px;
+    padding: 4px 8px 3px;
+    text-decoration: none;
+    vertical-align: middle;
+    gap: 4px;
+    background: #FFFFFF;
+
+    border: 1px solid #DEE2E6;
+    border-radius: 4px;
+
+
+    font-weight: bold;
+    font-size: 12px;
+
+    align-items: center;
+
+    color: #495057;
+  }
+
+  .logo-parts1,.logo-parts2,.logo-parts3,.logo-parts4,.logo-parts5,.logo-parts6,.logo-parts7 {
+    position: absolute;
+    width: 70%;
+    height: 70%;
+    margin: 32% 12% 0 18%;
+    z-index: 10;
+    background-repeat: no-repeat;
+  }
+
+  .logo-parts1 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M53.2459%20104.639L20.918%20205.472L0%20144.592L53.2459%20104.639Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts2 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M66.5576%2095.126L32.3281%20195.959L53.2462%20258.743L66.5576%2095.126Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts3 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M74.1637%20119.858L62.7539%20281.572H127.41L74.1637%20119.858Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts4 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M74.1638%2089.4185L127.41%20251.132H192.065L74.1638%2089.4185Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts5 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M45.6392%2038.0504L163.541%20201.667L98.8851%200L45.6392%2038.0504Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts6 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M117.902%2026.6357L182.558%20228.303L171.148%2064.6861L117.902%2026.6357Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+  .logo-parts7 {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20width%3D%22232%22%20height%3D%22282%22%20viewBox%3D%220%200%20232%20282%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cg%20opacity%3D%220.15%22%3E%0A%3Cpath%20d%3D%22M178.754%2076.1006L192.065%20239.717L232%20114.151L178.754%2076.1006Z%22%20fill%3D%22%232A278C%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E');
+  }
+
+  .logo-parts1::before,.logo-parts2::before,.logo-parts3::before,.logo-parts4::before,.logo-parts5::before,.logo-parts6::before,.logo-parts7::before {
+    background-color: rgba(0, 0, 0, 0.0);
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+  }
+
+  .fadeIn1{
+    animation-name:fadeInAnime;
+    animation-delay: 300ms;
+    animation-duration: 1100ms;
+    animation-fill-mode:forwards;
+    animation-timing-function: ease-in;
+    transition: .8s;
+    opacity:0;
+  }
+  .fadeIn2{
+    animation-name:fadeInAnime;
+    animation-delay: 600ms;
+    animation-duration: 1400ms;
+    animation-fill-mode:forwards;
+    animation-timing-function: ease-in;
+    transition: .8s;
+    opacity:0;
+  }
+  @keyframes fadeInAnime{
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  .student-card > .body-outline > .body > .detail {
+    padding: 20px;
+    position: relative;
+    min-height: 352px;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area {
+    display: -webkit-flex;
+    display: flex;
+    width: 100%;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area > .face-image {
+    display: inline-block;
+    width: 50%;
+    min-width: 147px;
+    padding-right: 12px;
+  }
+
+  .student-card > .body-outline > .body > .detail > .top-area > .face-image > img {
+    z-index: 5;
+    width: 100%;
+    border-radius: 13px;
+  }
+  .student-card > .body-outline > .body > .detail > .top-area > .right-area {
+    display: inline-block;
+    position: relative;
+    margin: auto 0;
+    width: 50%;
+  }
+
+  .student-card > .body-outline > .body > .detail > .bottom-area {
+    display: block;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline {
+    position: relative;
+    bottom:0px;
+    right:0px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    height: 98px;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline > .sign-message {
+    float: right;
+    font-size: 14px;
+    padding-left: 20px;
+    font-weight: 500;
+  }
+
+  .student-card > .body-outline > .body > .sign-area-outline > .sign-name {
+    float: right;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    padding-right: 24px;
+  }
+
+  .title {
+    padding-right: 12px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+
+    letter-spacing: 0.05em;
+
+    color: #45429D;
+    background-color: unset;
+    vertical-align: baseline;
+
+  }
+
+  .view-per-title {
+    width: 5.7rem;
+    vertical-align: top;
+  }
+  .view-per-value {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width:340px) {
+  .student-card > .body-outline > .body > .sign-area-outline {
+    position: relative;
+    bottom:0px;
+    right:0px;
+    padding-right: 0;
+    padding-bottom: 0;
+    height: 93px;
+  }
+}
+
+.value-small, .value, .value-large {
+  display: inline-block;
+  font-weight: bold;
+  line-height: 100%;
+
+  color: #212529;
+  background-color: unset;
+  overflow-wrap:  anywhere;
+  vertical-align: baseline;
+}
+.value-small {
+  font-size: 16px;
+}
+.value {
+  font-size: 20px;
+}
+.value-large {
+  font-size: 24px;
+  padding-right: 20px;
+}
+.js-resize-20 {
+  padding-right: 2px;
+}
+.js-resize-frame {
+  width: 100%;
+}
+.modal-header {
+  background: #F8F9FA!important;
+  border-bottom: unset!important;
+}
+
+.modal-content {
+  border: 1px solid #DEE2E6;
+  box-shadow: 0px 1px 4px rgba(33, 37, 41, 0.2);
+  border-radius: calc(.3rem - 1px);
+}
+.modal-label-blue {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 19px;
+  color: #000066;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+.modal-label-black {
+  font-weight: bold;
+  font-size: 16px;
+  line-height: 19px;
+  color: #212529;
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+.modal-body-message {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #212529;
+  flex: none;
+  order: 1;
+  flex-grow: 0;
+}
+
+.fix-modal-title {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 19px;
+}
+.fix-modal-body {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.fix-modal-body::-webkit-scrollbar {
+  display: none;
+}
+.protect-mode {
+  pointer-events: none;
+  user-select:none;
+  -moz-user-select:none;
+  -ms-user-select:none;
+  -webkit-user-select:none;
+  -khtml-user-select:none;
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -webkit-touch-callout: none;
+  -moz-touch-callout:none;
+  z-index: 100;
+}
